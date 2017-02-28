@@ -1,4 +1,4 @@
-**# ART**
+# ART
 
 the art is a really bla bla bla
 
