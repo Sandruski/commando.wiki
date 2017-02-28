@@ -1,10 +1,10 @@
-# ART
+## ART
 
 the art is a really bla bla bla
 
-**## Mood analysis**
+### Mood analysis
 
-**## Level art**
+### Level art
 
-**## Sprites**
+### Sprites
 
