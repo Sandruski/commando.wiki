@@ -7,7 +7,9 @@
 <table>
 <tr> 
 <td> asdfasfsafas </td> 
-<td> asdfassdfafsafsfasffsafas </td> 
+<td> <pre> asdfassdfafsafsfasffsafas
+sdfsaf
+sdfs</pre> </td> 
 </tr>
 </table>
 
