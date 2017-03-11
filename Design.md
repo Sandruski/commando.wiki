@@ -1,6 +1,14 @@
 # Narrative structure
 
 # Analysis of each level
+[Our study is strictly focused on the FIRST MISSION of the game, so it analysis its levels from 1-4]
+*Secret rooms are not explained in this section. To check them with full detail read 'GAMEPLAY'.
+
+
+## ITEMS & POWER-UPS
+
+## ENEMIES
+[Because enemies die when one bullet or one grenade touches them (at first hit), all their points are also one-hit points]
 
 <table>
 <tr> 
@@ -9,8 +17,7 @@
 </tr>
 </table>
 
-[Our study is strictly focused on the FIRST MISSION of the game, so it analysis its levels from 1-4]
-*Secret rooms are not explained in this section. To check them with full detail read 'GAMEPLAY'.
+
 
 
 
