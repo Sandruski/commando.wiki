@@ -1,5 +1,5 @@
 ##gets(name);
-![](https://github.com/Sandruski/gets-name-/blob/master/logo.png)
+<img src="https://github.com/Sandruski/gets-name-/blob/master/logo.png" width="600">
 
 ##Game Title 
 
