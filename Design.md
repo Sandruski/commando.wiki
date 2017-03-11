@@ -22,6 +22,8 @@
 # Gameplay
 
 ## SECRET ROOMS
+[The secret rooms from each area have been numbered, having the first one of each area the number 1]
+
 ### AREA 1
 
 ### AREA 2
