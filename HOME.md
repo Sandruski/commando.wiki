@@ -1,4 +1,4 @@
-##gets(name);
+##gets(name); 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/logo.png" width="300">
 
 ##Game Title 
