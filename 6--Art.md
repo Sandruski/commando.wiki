@@ -4,7 +4,7 @@
 
 ### Sprites
 
-**Programms Used:**
+**Programs Used:**
 
 Photoshop CS6
 
