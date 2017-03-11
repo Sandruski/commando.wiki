@@ -19,6 +19,13 @@
 
 ## OTHER ELEMENTS & OBSTACLES
 
-
-
 # Gameplay
+
+## SECRET ROOMS
+### AREA 1
+
+### AREA 2
+
+### AREA 3
+
+### AREA 4
