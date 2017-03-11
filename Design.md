@@ -3,7 +3,7 @@
 <img src="https://github.com/favicon.ico" width="400" height="10">
 
 # Analysis of each level
-[Our study is strictly focused on the FIRST MISSION of the game, so it analysis its levels from 1-4]
+[Our study is strictly focused on the FIRST MISSION of the game, so it analysis its levels from 1 to 4]
 *Secret rooms are not explained in this section. To check them with full detail read 'GAMEPLAY'.
 
 
