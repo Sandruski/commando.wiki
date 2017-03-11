@@ -6,8 +6,10 @@
 
 **Programms Used:**
 
-Photoshop CS6 
+Photoshop CS6
+
 SpriteTracer
+
 FCEUX 
 
 Both Photoshop and SpriteTracer are all the image editor programs that we used to took the sprites. We started with fceux, a strong NES emulator than enabled us to took captures and later proceed with making the sprite sheets.
