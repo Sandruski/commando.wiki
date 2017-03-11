@@ -1,4 +1,6 @@
-# Narrative structure
+![test](https://github.com/favicon.ico)
+
+<img src="https://github.com/favicon.ico" width="48">
 
 # Analysis of each level
 [Our study is strictly focused on the FIRST MISSION of the game, so it analysis its levels from 1-4]
