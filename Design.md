@@ -1,8 +1,6 @@
-# DESIGN
+# Narrative structure
 
-## 1. NARRATIVE STRUCTURE
-
-## 2. ANALYSIS OF EACH LEVEL
+# Analysis of each level
 
 <table>
 <tr> 
@@ -16,4 +14,4 @@
 
 
 
-## 3. GAMEPLAY
+# Gameplay
