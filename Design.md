@@ -22,7 +22,7 @@
 # Gameplay
 
 ## SECRET ROOMS
-[The secret rooms from each area have been numbered, having the first one of each area the number 1]
+[The secret rooms from each area have been given a letter, having the first one of each area the letter a]
 
 ### AREA 1
 
