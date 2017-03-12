@@ -50,7 +50,7 @@ Guillem Costa responsability and GitHub account:
 
 •	GitHub: [DatBeQuiet](https://github.com/DatBeQuiet)
 
-![](https://github.com/Sandruski/gets-name-/blob/master/Miis/20170312145403%20-%20copia.png)
+<img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/20170312145403%20-%20copia.png" width="100">
 
 Aleix Gabarró responsability and GitHub account:
 
@@ -63,3 +63,5 @@ Sandra Alvarez responsability and GitHub account:
 •	Management.
 
 •	GitHub: [Sandruski](https://github.com/Sandruski)
+
+<img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/Sandra_Mii.jpg" width="100">
