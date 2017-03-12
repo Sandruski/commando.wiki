@@ -61,12 +61,12 @@ Aleix Gabarró responsability and GitHub account:
 
 [Index](https://github.com/Sandruski/gets-name-/wiki/2.--Index)
 
-[General Analysis](https://github.com/Sandruski/gets-name-/wiki/2.--General-analysis)
+[General Analysis](https://github.com/Sandruski/gets-name-/wiki/3.--General-analysis)
 
-[Design](https://github.com/Sandruski/gets-name-/wiki/3.-Design)
+[Design](https://github.com/Sandruski/gets-name-/wiki/4.-Design)
 
-[UI](https://github.com/Sandruski/gets-name-/wiki/4.-UI)
+[UI](https://github.com/Sandruski/gets-name-/wiki/5.-UI)
 
-[Audio](https://github.com/Sandruski/gets-name-/wiki/5.-Audio)
+[Audio](https://github.com/Sandruski/gets-name-/wiki/6.-Audio)
 
-[Art](https://github.com/Sandruski/gets-name-/wiki/6.--Art)
+[Art](https://github.com/Sandruski/gets-name-/wiki/7.--Art)
