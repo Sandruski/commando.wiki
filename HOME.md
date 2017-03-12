@@ -11,9 +11,13 @@
 Index
 
 General Analysis
+
 Design
+
 UI
+
 Audio
+
 Art
 
 ##Game description
@@ -30,15 +34,26 @@ In the NES version, there is a more powerful machine gun upgrade, as well as "gl
 ##Team members
 
 Aleix Castillo GitHub account and responsibility
+
 •	Design/QA.
+
 •	GitHub: AleixCas95.
 
+
 Guillem Costa GitHub account and responsibility
+
 •	Art.
+
 •	GitHub: DatBeQuiet.
+
 Aleix Gabarró GitHub account and responsibility
+
 •	Code.
+
 •	GitHub: AleixGab
+
 Sandra Alvarez GitHub account and responsibility
+
 •	Management.
+
 •	GitHub: Sandruski
