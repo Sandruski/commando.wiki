@@ -41,7 +41,7 @@ Aleix Castillo responsability and GitHub account:
 
 •	Design/QA.
 
-•	GitHub: [AleixCas95](https://github.com/AleixCas95).
+•	GitHub: [AleixCas95](https://github.com/AleixCas95)
 
 
 Guillem Costa responsability and GitHub account:
