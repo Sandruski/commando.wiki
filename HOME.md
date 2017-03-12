@@ -37,23 +37,23 @@ Aleix Castillo responsability and GitHub account:
 
 •	Design/QA.
 
-•	GitHub: AleixCas95.
+•	GitHub: [AleixCas95](https://github.com/AleixCas95).
 
 
 Guillem Costa responsability and GitHub account:
 
 •	Art.
 
-•	GitHub: DatBeQuiet.
+•	GitHub: [DatBeQuiet](https://github.com/DatBeQuiet)
 
 Aleix Gabarró responsability and GitHub account:
 
 •	Code.
 
-•	GitHub: AleixGab
+•	GitHub: [AleixGab](https://github.com/aleixgab)
 
 Sandra Alvarez responsability and GitHub account:
 
 •	Management.
 
-•	GitHub: Sandruski
+•	GitHub: [Sandruski](https://github.com/Sandruski)
