@@ -1,12 +1,12 @@
 #gets(name); project 1: Commando
 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/logo.png" width="300">
-<br><I>gets(name); logo</I>
+<br><I>gets(name); logo</I><br><br>
 
 ##Game Title
 
 ![](https://github.com/Sandruski/gets-name-/blob/master/NES-commando.gif)
-<br><I>Commando</I>
+<br><I>Commando</I><br><br>
 
 ##Game description
 
@@ -21,13 +21,21 @@ In the NES version, there is a more powerful machine gun upgrade, as well as "gl
 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/Art%20wiki/Commando%20(USA)-7.png" width="300">
 <img src="https://github.com/Sandruski/gets-name-/blob/master/Art%20wiki/Commando%20(USA)-2.png" width="300"> <br>
-_In-game footage_
+_In-game footage_<br><br>
 
 ##Team members
 
+Sandra Alvarez responsability and GitHub account:
+
+•	Management.
+
+•	GitHub: [Sandruski](https://github.com/Sandruski)
+
+<img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/Sandra_Mii.jpg" width="100">
+
 Aleix Castillo responsability and GitHub account:
 
-•	Design/QA.
+•	QA.
 
 •	GitHub: [AleixCas95](https://github.com/AleixCas95)
 
@@ -47,15 +55,7 @@ Aleix Gabarró responsability and GitHub account:
 
 •	GitHub: [AleixGab](https://github.com/aleixgab)
 
-<img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/MII%20Aleix2.jpeg" width="100">
-
-Sandra Alvarez responsability and GitHub account:
-
-•	Management.
-
-•	GitHub: [Sandruski](https://github.com/Sandruski)
-
-<img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/Sandra_Mii.jpg" width="100">
+<img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/MII%20Aleix2.jpeg" width="100"><br><br>
 
 ## Wiki Contents
 
