@@ -52,7 +52,7 @@ Aleix Gabarró responsability and GitHub account:
 
 •	GitHub: AleixGab
 
-Sandra Alvarez responsability and GitHub accoun:
+Sandra Alvarez responsability and GitHub account:
 
 •	Management.
 
