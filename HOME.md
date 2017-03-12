@@ -10,7 +10,7 @@
 
 ##Start menu ingame
 
-<img src=https://github.com/Sandruski/gets-name-/blob/master/imatges%20UI/startgame.jpg"300">
+<img src=https://github.com/Sandruski/gets-name-/blob/master/imatges%20UI/startgame.jpg" width="300">
 
 ##Index
 
