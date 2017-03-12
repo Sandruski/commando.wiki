@@ -50,6 +50,8 @@ Guillem Costa responsability and GitHub account:
 
 •	GitHub: [DatBeQuiet](https://github.com/DatBeQuiet)
 
+![](https://github.com/Sandruski/gets-name-/blob/master/Miis/20170312145403%20-%20copia.png)
+
 Aleix Gabarró responsability and GitHub account:
 
 •	Code.
