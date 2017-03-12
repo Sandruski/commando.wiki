@@ -12,18 +12,6 @@
 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/imatges%20UI/startgame.jpg" width="500">
 
-##Index
-
-[General Analysis](https://github.com/Sandruski/gets-name-/wiki/2.--General-analysis)
-
-[Design](https://github.com/Sandruski/gets-name-/wiki/3.-Design)
-
-[UI](https://github.com/Sandruski/gets-name-/wiki/4.-UI)
-
-[Audio](https://github.com/Sandruski/gets-name-/wiki/5.-Audio)
-
-[Art](https://github.com/Sandruski/gets-name-/wiki/6.--Art)
-
 ##Game description
 
 Commando is a shoot and run, vertically scrolling arcade game released in 1985.
@@ -65,3 +53,15 @@ Sandra Alvarez responsability and GitHub account:
 •	GitHub: [Sandruski](https://github.com/Sandruski)
 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/Sandra_Mii.jpg" width="100">
+
+##Index
+
+[General Analysis](https://github.com/Sandruski/gets-name-/wiki/2.--General-analysis)
+
+[Design](https://github.com/Sandruski/gets-name-/wiki/3.-Design)
+
+[UI](https://github.com/Sandruski/gets-name-/wiki/4.-UI)
+
+[Audio](https://github.com/Sandruski/gets-name-/wiki/5.-Audio)
+
+[Art](https://github.com/Sandruski/gets-name-/wiki/6.--Art)
