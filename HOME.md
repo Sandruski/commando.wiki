@@ -55,7 +55,9 @@ Sandra Alvarez responsability and GitHub account:
 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/Sandra_Mii.jpg" width="100">
 
-##Index
+## Wiki Contents
+
+[Index](https://github.com/Sandruski/gets-name-/wiki/1.--Index)
 
 [General Analysis](https://github.com/Sandruski/gets-name-/wiki/2.--General-analysis)
 
