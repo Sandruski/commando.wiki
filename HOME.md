@@ -33,26 +33,26 @@ In the NES version, there is a more powerful machine gun upgrade, as well as "gl
 
 ##Team members
 
-Aleix Castillo GitHub account and responsibility
+Aleix Castillo responsability and GitHub account:
 
 •	Design/QA.
 
 •	GitHub: AleixCas95.
 
 
-Guillem Costa GitHub account and responsibility
+Guillem Costa responsability and GitHub account:
 
 •	Art.
 
 •	GitHub: DatBeQuiet.
 
-Aleix Gabarró GitHub account and responsibility
+Aleix Gabarró responsability and GitHub account:
 
 •	Code.
 
 •	GitHub: AleixGab
 
-Sandra Alvarez GitHub account and responsibility
+Sandra Alvarez responsability and GitHub accoun:
 
 •	Management.
 
