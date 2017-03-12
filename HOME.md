@@ -57,7 +57,7 @@ Sandra Alvarez responsability and GitHub account:
 
 ## Wiki Contents
 
-[Index](https://github.com/Sandruski/gets-name-/wiki/1.--Index)
+[Index](https://github.com/Sandruski/gets-name-/wiki/2.--Index)
 
 [General Analysis](https://github.com/Sandruski/gets-name-/wiki/2.--General-analysis)
 
