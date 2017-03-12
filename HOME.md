@@ -12,13 +12,13 @@
 
 [General Analysis](https://github.com/Sandruski/gets-name-/wiki/2.--General-analysis)
 
-Design
+[Design](https://github.com/Sandruski/gets-name-/wiki/3.-Design)
 
-UI
+[UI](https://github.com/Sandruski/gets-name-/wiki/4.-UI)
 
-Audio
+[Audio](https://github.com/Sandruski/gets-name-/wiki/5.-Audio)
 
-Art
+[Art](https://github.com/Sandruski/gets-name-/wiki/6.--Art)
 
 ##Game description
 
