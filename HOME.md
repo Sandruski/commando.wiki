@@ -31,6 +31,7 @@ Aleix Castillo responsability and GitHub account:
 
 •	GitHub: [AleixCas95](https://github.com/AleixCas95)
 
+<img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/miialeix.jpg" width="100">
 
 Guillem Costa responsability and GitHub account:
 
