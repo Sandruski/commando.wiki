@@ -8,10 +8,6 @@
 ![](https://github.com/Sandruski/gets-name-/blob/master/NES-commando.gif)
 <br><I>Commando</I>
 
-##Start menu ingame
-
-<img src="https://github.com/Sandruski/gets-name-/blob/master/imatges%20UI/startgame.jpg" width="500">
-
 ##Game description
 
 Commando is a shoot and run, vertically scrolling arcade game released in 1985.
@@ -24,7 +20,7 @@ At the end of each level, the screen stops, and the player must fight several so
 In the NES version, there is a more powerful machine gun upgrade, as well as "glasses" to let the player view all the hidden bunkers and an unlimited grenade upgrade (the player will lose these upgrades after losing a life).
 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/Art%20wiki/Commando%20(USA)-7.png" width="300">
-<img src="https://github.com/Sandruski/gets-name-/blob/master/imatges%20UI/startgame.jpg" width="300"> <br>
+<img src="https://github.com/Sandruski/gets-name-/blob/master/Art%20wiki/Commando%20(USA)-2.png" width="300"> <br>
 _In-game footage_
 
 ##Team members
