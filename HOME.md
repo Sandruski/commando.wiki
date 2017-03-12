@@ -10,7 +10,7 @@
 
 ##Index
 
-General Analysis
+[General Analysis](https://github.com/Sandruski/gets-name-/wiki/2.--General-analysis)
 
 Design
 
