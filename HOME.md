@@ -47,7 +47,7 @@ Aleix Gabarró responsability and GitHub account:
 
 •	GitHub: [AleixGab](https://github.com/aleixgab)
 
-<img src="" width="100">
+<img src="https://github.com/Sandruski/gets-name-/blob/master/Miis/MII%20Aleix2.jpeg" width="100">
 
 Sandra Alvarez responsability and GitHub account:
 
