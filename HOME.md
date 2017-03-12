@@ -23,6 +23,10 @@ In the game you have a sub-machine gun with unlimited ammunition as well as a li
 At the end of each level, the screen stops, and the player must fight several soldiers streaming from a gate or fortress. They are ordered out by a cowardly officer, who immediately runs away, although shooting him in the back awards the player bonus points. You can win bonus points if you safe the prisoners from the enemy soldiers in different parts of the game.
 In the NES version, there is a more powerful machine gun upgrade, as well as "glasses" to let the player view all the hidden bunkers and an unlimited grenade upgrade (the player will lose these upgrades after losing a life).
 
+<img src="https://github.com/Sandruski/gets-name-/blob/master/Art%20wiki/Commando%20(USA)-7.png" width="300">
+<img src="https://github.com/Sandruski/gets-name-/blob/master/imatges%20UI/startgame.jpg" width="300"> <br>
+_In-game footage_
+
 ##Team members
 
 Aleix Castillo responsability and GitHub account:
