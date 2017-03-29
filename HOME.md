@@ -1,14 +1,14 @@
-#gets(name); project 1: Commando
+# gets(name); project 1: Commando
 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/logo.png" width="300">
 <br><I>gets(name); logo</I><br><br>
 
-##Game Title
+## Game Title
 
 ![](https://github.com/Sandruski/gets-name-/blob/master/NES-commando.gif)
 <br><I>Commando</I><br><br>
 
-##Game description
+## Game description
 
 Commando is a shoot and run, vertically scrolling arcade game released in 1985.
 It’s one of the most influenceable games of this genre. This game was realized in various home consoles and home computers.
@@ -23,7 +23,7 @@ In the NES version, there is a more powerful machine gun upgrade, as well as "gl
 <img src="https://github.com/Sandruski/gets-name-/blob/master/Art%20wiki/Commando%20(USA)-2.png" width="300"> <br>
 _In-game footage_<br><br>
 
-##Team members
+## Team members
 
 Sandra Alvarez responsability and GitHub account:
 
