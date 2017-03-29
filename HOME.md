@@ -21,7 +21,7 @@ In the NES version, there is a more powerful machine gun upgrade, as well as "gl
 
 <img src="https://github.com/Sandruski/gets-name-/blob/master/Art%20wiki/Commando%20(USA)-7.png" width="300">
 <img src="https://github.com/Sandruski/gets-name-/blob/master/Art%20wiki/Commando%20(USA)-2.png" width="300"> <br>
-_In-game footage_<br><br>
+<I>In-game footage</I><br><br>
 
 ## Team members
 
